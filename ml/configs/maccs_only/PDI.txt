@@ -1,0 +1,7 @@
+npy_path:data/derived/PDI_maccs_only.npy
+res_folder:results/maccs_only/PDI
+hyperparameters_file:ml/hyperparameters/maccs_only/PDI.json
+if_rdkit:1
+if_mix:0
+n_splits:5
+seed:48

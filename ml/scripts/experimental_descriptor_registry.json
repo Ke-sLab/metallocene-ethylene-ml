@@ -1,0 +1,1005 @@
+{
+  "schema": "experimental_xyz_85_2026_10_22",
+  "description": "Curated physical substituent counts per named 85-structure experimental XYZ catalogue. Counts follow the scaffold-specific convention used in SI Table S8. New Mono-Unbridged-Zr-001 CpMe5 uses 5; no coordinate-only substituent guesses.",
+  "structures": {
+    "Bis-Bridged-Hf-001": {
+      "n_substituents_total": 3,
+      "xyz_sha256": "f66031c15c92b5e7bb634bce04db6f15b008bf78f8e17e1063c616a22c8a8b15",
+      "atom_count": 93,
+      "element_counts": {
+        "C": 44,
+        "Cl": 2,
+        "H": 46,
+        "Hf": 1
+      }
+    },
+    "Bis-Bridged-Hf-002": {
+      "n_substituents_total": 3,
+      "xyz_sha256": "47976827e35a40ae53e300593ae6072e373160db88c3c079dfe7dc33431be75d",
+      "atom_count": 90,
+      "element_counts": {
+        "C": 43,
+        "Cl": 2,
+        "H": 44,
+        "Hf": 1
+      }
+    },
+    "Bis-Bridged-Hf-003": {
+      "n_substituents_total": 3,
+      "xyz_sha256": "ec7b7cead0023c82fd66dc76d398e3237422ac9d659474742823285f4ddcac95",
+      "atom_count": 97,
+      "element_counts": {
+        "C": 40,
+        "Cl": 2,
+        "H": 54,
+        "Hf": 1
+      }
+    },
+    "Bis-Bridged-Hf-004": {
+      "n_substituents_total": 8,
+      "xyz_sha256": "c0aaac6fc42d45b752ae837fe91a0ed6675bb0f402f8590dddf89df304df213f",
+      "atom_count": 90,
+      "element_counts": {
+        "C": 38,
+        "Cl": 2,
+        "H": 48,
+        "Hf": 1,
+        "Si": 1
+      }
+    },
+    "Bis-Bridged-Ti-001": {
+      "n_substituents_total": 4,
+      "xyz_sha256": "bfddd981c7001503c1e8206559534ef8a842205ad21f5fe4f8cf961e90e51ae8",
+      "atom_count": 68,
+      "element_counts": {
+        "C": 34,
+        "Cl": 2,
+        "H": 30,
+        "Si": 1,
+        "Ti": 1
+      }
+    },
+    "Bis-Bridged-Zr-001": {
+      "n_substituents_total": 0,
+      "xyz_sha256": "bdf6f8c633cea575f27a421ae5bcd9f60e1a02aad98026083ad11d891c54ee9e",
+      "atom_count": 47,
+      "element_counts": {
+        "C": 20,
+        "Cl": 2,
+        "H": 24,
+        "Zr": 1
+      }
+    },
+    "Bis-Bridged-Zr-002": {
+      "n_substituents_total": 0,
+      "xyz_sha256": "72be3cf8ebe85557807cbc78668933e2d69d20d1ef888d5eb944dcfa7bde6ddb",
+      "atom_count": 35,
+      "element_counts": {
+        "C": 13,
+        "Cl": 2,
+        "H": 17,
+        "N": 1,
+        "Si": 1,
+        "Zr": 1
+      }
+    },
+    "Bis-Bridged-Zr-003": {
+      "n_substituents_total": 0,
+      "xyz_sha256": "0bf9d15ae1f897f8992ff5728f703fb29c97ee9d30cb7270b003eb7112e0d091",
+      "atom_count": 41,
+      "element_counts": {
+        "C": 15,
+        "Cl": 2,
+        "H": 21,
+        "N": 1,
+        "Si": 1,
+        "Zr": 1
+      }
+    },
+    "Bis-Bridged-Zr-004": {
+      "n_substituents_total": 4,
+      "xyz_sha256": "b6d919380b5e02a3bc869b09d9856aedc60af7a6dbd19802d09f0b88217afbbe",
+      "atom_count": 47,
+      "element_counts": {
+        "C": 17,
+        "Cl": 2,
+        "H": 25,
+        "N": 1,
+        "Si": 1,
+        "Zr": 1
+      }
+    },
+    "Bis-Bridged-Zr-005": {
+      "n_substituents_total": 3,
+      "xyz_sha256": "215f4c3b21e5247c792ce802cdf586e9acc54d9b66b75959a23ef99548c44166",
+      "atom_count": 99,
+      "element_counts": {
+        "C": 46,
+        "Cl": 2,
+        "H": 50,
+        "Zr": 1
+      }
+    },
+    "Bis-Bridged-Zr-006": {
+      "n_substituents_total": 3,
+      "xyz_sha256": "d163109970a93a10d062933b7968fdcbf04206c6d2d8950dd0375492b5df28f6",
+      "atom_count": 90,
+      "element_counts": {
+        "C": 43,
+        "Cl": 2,
+        "H": 44,
+        "Zr": 1
+      }
+    },
+    "Bis-Bridged-Zr-007": {
+      "n_substituents_total": 3,
+      "xyz_sha256": "2e804ef4f9da30ca80c15a6450d4fb98705f67431ed9b673f21e32f5973a07e3",
+      "atom_count": 93,
+      "element_counts": {
+        "C": 44,
+        "Cl": 2,
+        "H": 46,
+        "Zr": 1
+      }
+    },
+    "Bis-Bridged-Zr-008": {
+      "n_substituents_total": 3,
+      "xyz_sha256": "f08afe77093f33a806a8310a89bc7616e40dfc1fd90ec5752fe7cc3ee0987378",
+      "atom_count": 97,
+      "element_counts": {
+        "C": 40,
+        "Cl": 2,
+        "H": 54,
+        "Zr": 1
+      }
+    },
+    "Bis-Bridged-Zr-009": {
+      "n_substituents_total": 7,
+      "xyz_sha256": "0153593a546de3a8ade3a53c98c45967cd88e9bbfbc58712fc546aede50c1353",
+      "atom_count": 57,
+      "element_counts": {
+        "Br": 2,
+        "C": 23,
+        "H": 30,
+        "Si": 1,
+        "Zr": 1
+      }
+    },
+    "Bis-Bridged-Zr-010": {
+      "n_substituents_total": 7,
+      "xyz_sha256": "ff46692e7d4c93b6277280338d6387dfe2f0f15ccc41eb3df0f439a2925727eb",
+      "atom_count": 83,
+      "element_counts": {
+        "C": 37,
+        "H": 44,
+        "Si": 1,
+        "Zr": 1
+      }
+    },
+    "Bis-Bridged-Zr-011": {
+      "n_substituents_total": 7,
+      "xyz_sha256": "af539ff1a121d38d1428dcbacb5bf53ea8a6e447d85b5c84e589eb9ade465d9f",
+      "atom_count": 63,
+      "element_counts": {
+        "C": 25,
+        "H": 36,
+        "Si": 1,
+        "Zr": 1
+      }
+    },
+    "Bis-Bridged-Zr-012": {
+      "n_substituents_total": 7,
+      "xyz_sha256": "f4dad9f3cf95dd2821494dd389f128c04dfcf21693e79ae6da3fc8db964f52bc",
+      "atom_count": 57,
+      "element_counts": {
+        "C": 23,
+        "Cl": 2,
+        "H": 30,
+        "Si": 1,
+        "Zr": 1
+      }
+    },
+    "Bis-Bridged-Zr-013": {
+      "n_substituents_total": 7,
+      "xyz_sha256": "9344e85ea9ba886c78bd393a9bce4b8dfb87ecf0c140795178d6a7a76a7c694d",
+      "atom_count": 66,
+      "element_counts": {
+        "C": 26,
+        "Cl": 2,
+        "H": 36,
+        "Si": 1,
+        "Zr": 1
+      }
+    },
+    "Bis-Bridged-Zr-014": {
+      "n_substituents_total": 7,
+      "xyz_sha256": "d01ec15204dc7c8e5d21ccdc98a067cbdb2400d2a7371c0701a2294ecc0ec7bb",
+      "atom_count": 66,
+      "element_counts": {
+        "C": 26,
+        "Cl": 2,
+        "H": 36,
+        "Si": 1,
+        "Zr": 1
+      }
+    },
+    "Bis-Bridged-Zr-015": {
+      "n_substituents_total": 0,
+      "xyz_sha256": "cafc59bc0d37bb5d3a6c626b40ac8ba3bf57056b6eb9c0c4c9b76331259d2132",
+      "atom_count": 30,
+      "element_counts": {
+        "C": 13,
+        "Cl": 2,
+        "H": 14,
+        "Zr": 1
+      }
+    },
+    "Bis-Bridged-Zr-016": {
+      "n_substituents_total": 0,
+      "xyz_sha256": "d4e2238446b4906a7a1a80510d94ea4399b33ad6d00bdf48a45bb6742a8aaabd",
+      "atom_count": 42,
+      "element_counts": {
+        "C": 21,
+        "Cl": 2,
+        "H": 18,
+        "Zr": 1
+      }
+    },
+    "Bis-Bridged-Zr-017": {
+      "n_substituents_total": 0,
+      "xyz_sha256": "ca619f35d4a9921b23d6614250e8e6b0bfc70f4341a02fbd7524adf3b7968220",
+      "atom_count": 54,
+      "element_counts": {
+        "Br": 2,
+        "C": 22,
+        "H": 28,
+        "Si": 1,
+        "Zr": 1
+      }
+    },
+    "Bis-Bridged-Zr-018": {
+      "n_substituents_total": 0,
+      "xyz_sha256": "62a8e5401706a35a4cdd5a671adb0ea03b90bc8dfa597204ac744f1f9a819fd5",
+      "atom_count": 80,
+      "element_counts": {
+        "C": 36,
+        "H": 42,
+        "Si": 1,
+        "Zr": 1
+      }
+    },
+    "Bis-Bridged-Zr-019": {
+      "n_substituents_total": 0,
+      "xyz_sha256": "c8a72ec0d126737fe581b4b356d7b299293dd35dee6cb9403ffe567d0f6a702a",
+      "atom_count": 60,
+      "element_counts": {
+        "C": 24,
+        "H": 34,
+        "Si": 1,
+        "Zr": 1
+      }
+    },
+    "Bis-Bridged-Zr-020": {
+      "n_substituents_total": 0,
+      "xyz_sha256": "a6e7b0ffdb7ce58b0a749d4acc383d6395c603c0724b4877ec280aee8d318915",
+      "atom_count": 54,
+      "element_counts": {
+        "C": 22,
+        "Cl": 2,
+        "H": 28,
+        "Si": 1,
+        "Zr": 1
+      }
+    },
+    "Bis-Bridged-Zr-021": {
+      "n_substituents_total": 0,
+      "xyz_sha256": "3a5ff805a4b5e6d4085df16f1bc0f1532602d7d967bcc844e981bf7f8c1a4859",
+      "atom_count": 54,
+      "element_counts": {
+        "C": 28,
+        "Cl": 2,
+        "H": 22,
+        "Si": 1,
+        "Zr": 1
+      }
+    },
+    "Bis-Bridged-Zr-022": {
+      "n_substituents_total": 8,
+      "xyz_sha256": "001b61e547886ff99b08c97a12602f9d1b46773a337ee005bd8a11ad7168657d",
+      "atom_count": 90,
+      "element_counts": {
+        "C": 38,
+        "Cl": 2,
+        "H": 48,
+        "Si": 1,
+        "Zr": 1
+      }
+    },
+    "Bis-Bridged-Zr-023": {
+      "n_substituents_total": 8,
+      "xyz_sha256": "755d0f0e71f96528fcfe926d5936b30d9521499a0fd2dd6c58a4dce0b0d70b58",
+      "atom_count": 96,
+      "element_counts": {
+        "C": 40,
+        "Cl": 2,
+        "H": 52,
+        "Si": 1,
+        "Zr": 1
+      }
+    },
+    "Bis-Bridged-Zr-024": {
+      "n_substituents_total": 8,
+      "xyz_sha256": "839b096ee5fe93a4cadfaa428bbc2da5772189ba9244f14e8c1fcf1fb6805a2b",
+      "atom_count": 96,
+      "element_counts": {
+        "C": 40,
+        "Cl": 2,
+        "H": 52,
+        "Si": 1,
+        "Zr": 1
+      }
+    },
+    "Bis-Bridged-Zr-025": {
+      "n_substituents_total": 8,
+      "xyz_sha256": "bf4099f5167aff6f706102c228978de7da479f3c288ed8ae613b95a6f4454d25",
+      "atom_count": 93,
+      "element_counts": {
+        "C": 39,
+        "Cl": 2,
+        "H": 50,
+        "Si": 1,
+        "Zr": 1
+      }
+    },
+    "Bis-Bridged-Zr-026": {
+      "n_substituents_total": 12,
+      "xyz_sha256": "565f54fbdc32e03c4df73ad03e36d52228cab120fbfd89a0a47de2303e42c203",
+      "atom_count": 75,
+      "element_counts": {
+        "C": 32,
+        "Cl": 2,
+        "H": 40,
+        "Zr": 1
+      }
+    },
+    "Bis-Bridged-Zr-027": {
+      "n_substituents_total": 12,
+      "xyz_sha256": "316e38b98b5797ad6046ae0ae958ffb3cfca8f3e0ea5a257960e4f2d2f521cc5",
+      "atom_count": 84,
+      "element_counts": {
+        "Br": 2,
+        "C": 34,
+        "H": 46,
+        "Si": 1,
+        "Zr": 1
+      }
+    },
+    "Bis-Bridged-Zr-028": {
+      "n_substituents_total": 4,
+      "xyz_sha256": "db246760272a436ce144492c080f57060cbb8603b3c6d8b08249cf0ca94023b3",
+      "atom_count": 68,
+      "element_counts": {
+        "C": 34,
+        "Cl": 2,
+        "H": 30,
+        "Si": 1,
+        "Zr": 1
+      }
+    },
+    "Bis-Bridged-Zr-029": {
+      "n_substituents_total": 12,
+      "xyz_sha256": "5a52bb9ba0d16799784124fe7675712fcb1c9668415013433d1394f0dbdc43ae",
+      "atom_count": 84,
+      "element_counts": {
+        "C": 34,
+        "Cl": 2,
+        "H": 46,
+        "Si": 1,
+        "Zr": 1
+      }
+    },
+    "Bis-Bridged-Zr-030": {
+      "n_substituents_total": 12,
+      "xyz_sha256": "b32f15638072f03c05a01a1805e43efb01a039575f4269b0ff55b4194275515c",
+      "atom_count": 78,
+      "element_counts": {
+        "C": 32,
+        "Cl": 2,
+        "H": 42,
+        "Si": 1,
+        "Zr": 1
+      }
+    },
+    "Bis-Bridged-Zr-031": {
+      "n_substituents_total": 2,
+      "xyz_sha256": "db1f0679de69ce6d2cd476dbbdcdd06cf3cd4c3cf850d70179861c89a5c820f1",
+      "atom_count": 60,
+      "element_counts": {
+        "C": 30,
+        "Cl": 2,
+        "H": 26,
+        "Si": 1,
+        "Zr": 1
+      }
+    },
+    "Bis-Bridged-Zr-032": {
+      "n_substituents_total": 12,
+      "xyz_sha256": "8d0189ea2fbfff0e64ce56f3a632a9d5668912e7fbc3dcaf122c891296576674",
+      "atom_count": 101,
+      "element_counts": {
+        "C": 46,
+        "H": 54,
+        "Zr": 1
+      }
+    },
+    "Bis-Bridged-Zr-033": {
+      "n_substituents_total": 0,
+      "xyz_sha256": "4cf4eac732a1b6f1dc8c85e2f4b4cb8e524f04a1c2cd1831e95e2bc4bb78fb7d",
+      "atom_count": 39,
+      "element_counts": {
+        "C": 20,
+        "Cl": 2,
+        "H": 16,
+        "Zr": 1
+      }
+    },
+    "Bis-Bridged-Zr-034": {
+      "n_substituents_total": 0,
+      "xyz_sha256": "f31aae1a490dd33c0f6648105b5f38d909445950760bc01356ac6143c6d574df",
+      "atom_count": 42,
+      "element_counts": {
+        "C": 20,
+        "Cl": 2,
+        "H": 18,
+        "Si": 1,
+        "Zr": 1
+      }
+    },
+    "Bis-Bridged-Zr-035": {
+      "n_substituents_total": 0,
+      "xyz_sha256": "faddc3c451c659cb2295094041ff38e4b1c7e21eb616aeb81945bf56127f894e",
+      "atom_count": 56,
+      "element_counts": {
+        "C": 30,
+        "Cl": 2,
+        "H": 22,
+        "Si": 1,
+        "Zr": 1
+      }
+    },
+    "Bis-Bridged-Zr-036": {
+      "n_substituents_total": 2,
+      "xyz_sha256": "3265bc8d176a78773c59f7740055149499acd66f79f026d46dc63d515e439f5f",
+      "atom_count": 83,
+      "element_counts": {
+        "C": 32,
+        "Cl": 2,
+        "H": 44,
+        "O": 2,
+        "Si": 2,
+        "Zr": 1
+      }
+    },
+    "Bis-Unbridged-Hf-001": {
+      "n_substituents_total": 2,
+      "xyz_sha256": "aa4f1250fbc3e6aaaa431fa21fc955a9fde807a5bfb64b150cf475832dec238a",
+      "atom_count": 47,
+      "element_counts": {
+        "C": 18,
+        "Cl": 2,
+        "H": 26,
+        "Hf": 1
+      }
+    },
+    "Bis-Unbridged-Hf-002": {
+      "n_substituents_total": 2,
+      "xyz_sha256": "5ec788ffdf88f6d7aef1635da76ef38d7c662cf9b70c33e930c9c2ee451edf32",
+      "atom_count": 47,
+      "element_counts": {
+        "C": 18,
+        "Cl": 2,
+        "H": 26,
+        "Hf": 1
+      }
+    },
+    "Bis-Unbridged-Ti-001": {
+      "n_substituents_total": 0,
+      "xyz_sha256": "220b5412edff2f4a7d851a7302c75b544c1bd6c30d41ae6ad49e683bef968dc6",
+      "atom_count": 23,
+      "element_counts": {
+        "C": 10,
+        "Cl": 2,
+        "H": 10,
+        "Ti": 1
+      }
+    },
+    "Bis-Unbridged-Zr-001": {
+      "n_substituents_total": 10,
+      "xyz_sha256": "d982b5e1d0ab6090a6d99aa181a0a4cab3fc07099a50e98b117adc5537f69524",
+      "atom_count": 53,
+      "element_counts": {
+        "C": 20,
+        "Cl": 2,
+        "H": 30,
+        "Zr": 1
+      }
+    },
+    "Bis-Unbridged-Zr-002": {
+      "n_substituents_total": 4,
+      "xyz_sha256": "93457fa0af115afaab1a6bc54d3497615ab35d91d5f6b7d72dbd07499992e057",
+      "atom_count": 53,
+      "element_counts": {
+        "C": 20,
+        "Cl": 2,
+        "H": 30,
+        "Zr": 1
+      }
+    },
+    "Bis-Unbridged-Zr-003": {
+      "n_substituents_total": 4,
+      "xyz_sha256": "fedaa84682e564f5956e5a6e7c8bca8aa2f5290d26f153d8d3f80ea6eafec6ab",
+      "atom_count": 35,
+      "element_counts": {
+        "C": 14,
+        "Cl": 2,
+        "H": 18,
+        "Zr": 1
+      }
+    },
+    "Bis-Unbridged-Zr-004": {
+      "n_substituents_total": 8,
+      "xyz_sha256": "d4b23d7d7631d687b7226c2a6246b774c1a612e068693c1d68b95c950e5a3fc3",
+      "atom_count": 47,
+      "element_counts": {
+        "C": 18,
+        "Cl": 2,
+        "H": 26,
+        "Zr": 1
+      }
+    },
+    "Bis-Unbridged-Zr-005": {
+      "n_substituents_total": 2,
+      "xyz_sha256": "359bea08b5525625e1254b8195977b34d6b78966c7cc8cf23111ad6bea06790c",
+      "atom_count": 29,
+      "element_counts": {
+        "C": 12,
+        "Cl": 2,
+        "H": 14,
+        "Zr": 1
+      }
+    },
+    "Bis-Unbridged-Zr-006": {
+      "n_substituents_total": 2,
+      "xyz_sha256": "445f17c668ccc100ce92d9a8797920879354f3f80f3be48884aa1665b7a52f32",
+      "atom_count": 47,
+      "element_counts": {
+        "C": 18,
+        "Cl": 2,
+        "H": 26,
+        "Zr": 1
+      }
+    },
+    "Bis-Unbridged-Zr-007": {
+      "n_substituents_total": 0,
+      "xyz_sha256": "7820421673b997af81dc59df0dc7d025c1063431f1a2363bd1bdbda6272e9a4f",
+      "atom_count": 29,
+      "element_counts": {
+        "C": 12,
+        "H": 16,
+        "Zr": 1
+      }
+    },
+    "Bis-Unbridged-Zr-008": {
+      "n_substituents_total": 0,
+      "xyz_sha256": "b4ac33c98741336fb356567f14adbe8509c19c37639c1655cc63e48abda0459b",
+      "atom_count": 23,
+      "element_counts": {
+        "C": 10,
+        "Cl": 2,
+        "H": 10,
+        "Zr": 1
+      }
+    },
+    "Bis-Unbridged-Zr-009": {
+      "n_substituents_total": 12,
+      "xyz_sha256": "2156a32b6ee378f3fd14619b68ae6a58849c3a9ffe0ba32050f41293f7b44dd4",
+      "atom_count": 103,
+      "element_counts": {
+        "C": 46,
+        "H": 56,
+        "Zr": 1
+      }
+    },
+    "Bis-Unbridged-Zr-010": {
+      "n_substituents_total": 12,
+      "xyz_sha256": "7d70ff680418acbd1a54e990bdf487655d9f6353a8fefb619a1358fa42be9d7b",
+      "atom_count": 77,
+      "element_counts": {
+        "C": 32,
+        "Cl": 2,
+        "H": 42,
+        "Zr": 1
+      }
+    },
+    "Bis-Unbridged-Zr-011": {
+      "n_substituents_total": 12,
+      "xyz_sha256": "7b3d942679a37e9422ff277c848dcc7d449a5d6a17f10329e79d4847be73f5c7",
+      "atom_count": 77,
+      "element_counts": {
+        "Br": 2,
+        "C": 32,
+        "H": 42,
+        "Zr": 1
+      }
+    },
+    "Bis-Unbridged-Zr-012": {
+      "n_substituents_total": 12,
+      "xyz_sha256": "427d5be8e4735c5ed432e6f8443c108b2d94d09983429dc101756be98670344e",
+      "atom_count": 71,
+      "element_counts": {
+        "Br": 2,
+        "C": 30,
+        "H": 38,
+        "Zr": 1
+      }
+    },
+    "Bis-Unbridged-Zr-013": {
+      "n_substituents_total": 12,
+      "xyz_sha256": "6ae876c88994e1faf8a91b28f6f0fa3e5d6b77a210096357314dca7e0b0d23eb",
+      "atom_count": 103,
+      "element_counts": {
+        "C": 46,
+        "H": 56,
+        "Zr": 1
+      }
+    },
+    "Bis-Unbridged-Zr-014": {
+      "n_substituents_total": 12,
+      "xyz_sha256": "30897a704b0ec71d412fdb3dbcbd7aef37d54b23c656577442b93eec8ccfe007",
+      "atom_count": 77,
+      "element_counts": {
+        "C": 32,
+        "Cl": 2,
+        "H": 42,
+        "Zr": 1
+      }
+    },
+    "Bis-Unbridged-Zr-015": {
+      "n_substituents_total": 0,
+      "xyz_sha256": "875aaf84019eccc62bf5ef6aad296b150a5dc27d9803011ffc0c1da8428c9d40",
+      "atom_count": 35,
+      "element_counts": {
+        "C": 18,
+        "Cl": 2,
+        "H": 14,
+        "Zr": 1
+      }
+    },
+    "Mono-Bridged-Cr-001": {
+      "n_substituents_total": 4,
+      "xyz_sha256": "a0658e5e88a5fe1c26969ff94707ab72a4130ea8ba4f3942ddf8f139a7b979b8",
+      "atom_count": 39,
+      "element_counts": {
+        "C": 17,
+        "Cl": 2,
+        "Cr": 1,
+        "H": 17,
+        "N": 2
+      }
+    },
+    "Mono-Bridged-Cr-002": {
+      "n_substituents_total": 4,
+      "xyz_sha256": "de2dc0a6e6cac4d3b2687168f8358a495cc7ca9aa4ea583dcfc215dd6cee1ea6",
+      "atom_count": 40,
+      "element_counts": {
+        "C": 18,
+        "Cl": 2,
+        "Cr": 1,
+        "H": 18,
+        "N": 1
+      }
+    },
+    "Mono-Bridged-Cr-003": {
+      "n_substituents_total": 4,
+      "xyz_sha256": "1d11501999b76f9edea3a69c79feb5be500bf3e3027b12961d753cc482585288",
+      "atom_count": 39,
+      "element_counts": {
+        "C": 17,
+        "Cl": 2,
+        "Cr": 1,
+        "H": 17,
+        "N": 2
+      }
+    },
+    "Mono-Bridged-Cr-004": {
+      "n_substituents_total": 1,
+      "xyz_sha256": "b634eeecb54bbea7e3aca61b36b0e8a15c5b638a806e910e4f2b16b118f45989",
+      "atom_count": 54,
+      "element_counts": {
+        "C": 24,
+        "Cl": 2,
+        "Cr": 1,
+        "H": 25,
+        "N": 2
+      }
+    },
+    "Mono-Bridged-Cr-005": {
+      "n_substituents_total": 1,
+      "xyz_sha256": "6e768790254265ac64ecdc6a8bf2f04a2cb30c4c4fdce01c1233a34f9806ebf5",
+      "atom_count": 49,
+      "element_counts": {
+        "C": 20,
+        "Cl": 2,
+        "Cr": 1,
+        "H": 24,
+        "N": 1,
+        "Si": 1
+      }
+    },
+    "Mono-Bridged-Cr-006": {
+      "n_substituents_total": 4,
+      "xyz_sha256": "e5470e6e3347d01e487cff66ea76ecef86cd1e82dd5f7e8e8d97bed1e251f71e",
+      "atom_count": 31,
+      "element_counts": {
+        "C": 16,
+        "Cl": 2,
+        "Cr": 1,
+        "H": 10,
+        "N": 1,
+        "S": 1
+      }
+    },
+    "Mono-Bridged-Cr-007": {
+      "n_substituents_total": 0,
+      "xyz_sha256": "c61ac16d7bac2aabd682204f60e872c75b5022514d4e452cdb7f8ecee328318c",
+      "atom_count": 34,
+      "element_counts": {
+        "C": 17,
+        "Cl": 2,
+        "Cr": 1,
+        "H": 12,
+        "N": 1,
+        "S": 1
+      }
+    },
+    "Mono-Bridged-Cr-008": {
+      "n_substituents_total": 1,
+      "xyz_sha256": "a32b67b5ccee16af12f6ea8e5176ee7d886ffe30a7affecde82ebe1d826bad34",
+      "atom_count": 46,
+      "element_counts": {
+        "C": 20,
+        "Cl": 2,
+        "Cr": 1,
+        "H": 20,
+        "N": 1,
+        "S": 1,
+        "Si": 1
+      }
+    },
+    "Mono-Bridged-Cr-009": {
+      "n_substituents_total": 2,
+      "xyz_sha256": "a62a0bbf7c4c8453baa47dc6e1aab488ccfbc489eaab715d68aa333165da43cb",
+      "atom_count": 61,
+      "element_counts": {
+        "C": 26,
+        "Cl": 2,
+        "Cr": 1,
+        "H": 30,
+        "N": 1,
+        "Si": 1
+      }
+    },
+    "Mono-Bridged-Cr-010": {
+      "n_substituents_total": 6,
+      "xyz_sha256": "27ebb0a773307096e0a14981bc1ed805244eb173dc461b0df81c336596faea6b",
+      "atom_count": 59,
+      "element_counts": {
+        "C": 26,
+        "Cl": 2,
+        "Cr": 1,
+        "H": 28,
+        "N": 1,
+        "Si": 1
+      }
+    },
+    "Mono-Bridged-Cr-011": {
+      "n_substituents_total": 2,
+      "xyz_sha256": "2815ab265cb570645deac53eec151e06b18ef4d52dbf933bbfb47ffb6f5c1431",
+      "atom_count": 31,
+      "element_counts": {
+        "C": 15,
+        "Cl": 2,
+        "Cr": 1,
+        "H": 12,
+        "N": 1
+      }
+    },
+    "Mono-Bridged-Ti-001": {
+      "n_substituents_total": 4,
+      "xyz_sha256": "95f63afe508594569d3e9beed0ef7b878481480c133f5580d01b3eee0993124c",
+      "atom_count": 47,
+      "element_counts": {
+        "C": 15,
+        "Cl": 2,
+        "H": 27,
+        "N": 1,
+        "Si": 1,
+        "Ti": 1
+      }
+    },
+    "Mono-Bridged-Ti-002": {
+      "n_substituents_total": 0,
+      "xyz_sha256": "d53d04bd17129eb3e2d5e5e58bbefc84ae9b8ced79ade6728dd0b84b2153cbbf",
+      "atom_count": 59,
+      "element_counts": {
+        "C": 21,
+        "Cl": 2,
+        "H": 33,
+        "N": 1,
+        "Si": 1,
+        "Ti": 1
+      }
+    },
+    "Mono-Bridged-Ti-003": {
+      "n_substituents_total": 6,
+      "xyz_sha256": "1b38952b5232d85e973ced06cb1c39f7074e213e4d3921de4aeadc27ef2527d2",
+      "atom_count": 80,
+      "element_counts": {
+        "Br": 2,
+        "C": 31,
+        "H": 44,
+        "O": 1,
+        "Si": 1,
+        "Ti": 1
+      }
+    },
+    "Mono-Bridged-Ti-004": {
+      "n_substituents_total": 6,
+      "xyz_sha256": "135d038b466b226f450ab7c72fb9883ac820e31ff7e4664b30163b874b23c008",
+      "atom_count": 80,
+      "element_counts": {
+        "C": 31,
+        "Cl": 2,
+        "H": 44,
+        "O": 1,
+        "Si": 1,
+        "Ti": 1
+      }
+    },
+    "Mono-Bridged-Ti-005": {
+      "n_substituents_total": 6,
+      "xyz_sha256": "bbab7da1f32ae0b97977816ab253d2fa0498bd53b913ed57c661e7aaed375640",
+      "atom_count": 94,
+      "element_counts": {
+        "C": 41,
+        "Cl": 2,
+        "H": 48,
+        "O": 1,
+        "Si": 1,
+        "Ti": 1
+      }
+    },
+    "Mono-Bridged-Ti-006": {
+      "n_substituents_total": 6,
+      "xyz_sha256": "e8a60a10046f93a3a52cb291f6d6a71dd10bbf779f277f7ed39f44d27cd80ed2",
+      "atom_count": 80,
+      "element_counts": {
+        "C": 31,
+        "H": 44,
+        "I": 2,
+        "O": 1,
+        "Si": 1,
+        "Ti": 1
+      }
+    },
+    "Mono-Bridged-Ti-007": {
+      "n_substituents_total": 6,
+      "xyz_sha256": "89e871d7fa39e5a99edafd4624b8aac275bc9cba522b1b42d4c1e76943b8b028",
+      "atom_count": 53,
+      "element_counts": {
+        "C": 22,
+        "Cl": 2,
+        "H": 26,
+        "O": 1,
+        "Si": 1,
+        "Ti": 1
+      }
+    },
+    "Mono-Bridged-Ti-008": {
+      "n_substituents_total": 0,
+      "xyz_sha256": "feeec10bf1420d22776d6526be081cbe84271b23060e17cdb075f91abbb6f031",
+      "atom_count": 71,
+      "element_counts": {
+        "C": 28,
+        "Cl": 2,
+        "H": 38,
+        "O": 1,
+        "Si": 1,
+        "Ti": 1
+      }
+    },
+    "Mono-Unbridged-Ti-001": {
+      "n_substituents_total": 1,
+      "xyz_sha256": "2af644dbd67bf0568861560ef6225775328cd16588758f36a48d3cbbc17e9e09",
+      "atom_count": 53,
+      "element_counts": {
+        "C": 18,
+        "Cl": 2,
+        "H": 31,
+        "N": 1,
+        "Ti": 1
+      }
+    },
+    "Mono-Unbridged-Ti-002": {
+      "n_substituents_total": 5,
+      "xyz_sha256": "a0368b0b7ff6704a342b53fd95324298f77c87fa6f658f67480c9696a378deef",
+      "atom_count": 56,
+      "element_counts": {
+        "C": 19,
+        "Cl": 2,
+        "H": 33,
+        "N": 1,
+        "Ti": 1
+      }
+    },
+    "Mono-Unbridged-Ti-003": {
+      "n_substituents_total": 5,
+      "xyz_sha256": "fcc4099711c8957ed72bed8efcc826add809233055890520a06fc84d11fd8883",
+      "atom_count": 58,
+      "element_counts": {
+        "C": 22,
+        "Cl": 2,
+        "H": 32,
+        "O": 1,
+        "Ti": 1
+      }
+    },
+    "Mono-Unbridged-Ti-004": {
+      "n_substituents_total": 5,
+      "xyz_sha256": "05075cdd6d4ae8c87092b864b913aa366384d48f1e305b6e7548210c63e3152f",
+      "atom_count": 46,
+      "element_counts": {
+        "C": 18,
+        "Cl": 2,
+        "H": 24,
+        "O": 1,
+        "Ti": 1
+      }
+    },
+    "Mono-Unbridged-Ti-005": {
+      "n_substituents_total": 0,
+      "xyz_sha256": "61f9e3bf864dd297ab9b7b1063a826e09356606aac6f6b3ae8bea6e5cf95dfa3",
+      "atom_count": 41,
+      "element_counts": {
+        "C": 14,
+        "Cl": 2,
+        "H": 23,
+        "N": 1,
+        "Ti": 1
+      }
+    },
+    "Mono-Unbridged-Ti-006": {
+      "n_substituents_total": 0,
+      "xyz_sha256": "7ee5ae73e029befffa45a809b49bd34fdbd4a9eaaffa31243d7a047c23234724",
+      "atom_count": 43,
+      "element_counts": {
+        "C": 17,
+        "Cl": 2,
+        "H": 22,
+        "O": 1,
+        "Ti": 1
+      }
+    },
+    "Mono-Unbridged-Zr-001": {
+      "n_substituents_total": 5,
+      "xyz_sha256": "a156bcd13c5295574449832fd895cabf3e03de92d99a709cbfa213d5d810adc4",
+      "atom_count": 29,
+      "element_counts": {
+        "C": 10,
+        "Cl": 3,
+        "H": 15,
+        "Zr": 1
+      }
+    }
+  }
+}

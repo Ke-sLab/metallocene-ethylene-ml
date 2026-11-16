@@ -1,0 +1,7 @@
+npy_path:data/derived/A_conditions_composite.npy
+res_folder:results/conditions_composite/A
+hyperparameters_file:ml/hyperparameters/conditions_composite/A.json
+if_rdkit:0
+if_mix:1
+n_splits:5
+seed:48

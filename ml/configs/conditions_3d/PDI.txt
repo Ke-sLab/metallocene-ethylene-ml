@@ -1,0 +1,7 @@
+npy_path:data/derived/PDI_conditions_3d.npy
+res_folder:results/conditions_3d/PDI
+hyperparameters_file:ml/hyperparameters/conditions_3d/PDI.json
+if_rdkit:0
+if_mix:1
+n_splits:5
+seed:48

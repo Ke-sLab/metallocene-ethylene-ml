@@ -1,0 +1,59 @@
+{
+  "models": [
+    {
+      "class": "RandomForestRegressor",
+      "args": [],
+      "kwargs": {
+        "n_estimators": 150,
+        "max_depth": 9
+      }
+    },
+    {
+      "class": "GradientBoostingRegressor",
+      "args": [],
+      "kwargs": {
+        "n_estimators": 300,
+        "learning_rate": 0.4,
+        "max_depth": 6
+      }
+    },
+    {
+      "class": "SVR",
+      "args": [],
+      "kwargs": {
+        "kernel": "rbf",
+        "C": 20,
+        "epsilon": 0.05
+      }
+    },
+    {
+      "class": "KNeighborsRegressor",
+      "args": [],
+      "kwargs": {
+        "n_neighbors": 4
+      }
+    },
+    {
+      "class": "XGBRegressor",
+      "args": [],
+      "kwargs": {
+        "n_estimators": 100,
+        "learning_rate": 0.2,
+        "max_depth": 4,
+        "objective": "reg:squarederror",
+        "verbosity": 0
+      }
+    },
+    {
+      "class": "CatBoostRegressor",
+      "args": [],
+      "kwargs": {
+        "iterations": 100,
+        "learning_rate": 0.25,
+        "depth": 6,
+        "verbose": 0,
+        "allow_writing_files": false
+      }
+    }
+  ]
+}

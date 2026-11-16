@@ -1,0 +1,7 @@
+npy_path:data/derived/A_conditions_morgan.npy
+res_folder:results/conditions_morgan/A
+hyperparameters_file:ml/hyperparameters/conditions_morgan/A.json
+if_rdkit:0
+if_mix:1
+n_splits:5
+seed:48

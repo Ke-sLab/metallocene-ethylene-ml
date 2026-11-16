@@ -1,0 +1,7 @@
+npy_path:data/derived/A_conditions_maccs.npy
+res_folder:results/conditions_maccs/A
+hyperparameters_file:ml/hyperparameters/conditions_maccs/A.json
+if_rdkit:0
+if_mix:1
+n_splits:5
+seed:48

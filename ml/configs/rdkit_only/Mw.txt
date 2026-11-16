@@ -1,0 +1,7 @@
+npy_path:data/derived/Mw_rdkit_only.npy
+res_folder:results/rdkit_only/Mw
+hyperparameters_file:ml/hyperparameters/rdkit_only/Mw.json
+if_rdkit:1
+if_mix:0
+n_splits:5
+seed:48
