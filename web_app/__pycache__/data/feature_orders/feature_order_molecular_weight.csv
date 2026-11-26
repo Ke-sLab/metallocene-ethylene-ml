@@ -1,0 +1,19 @@
+﻿feature
+Temperature
+Pressure
+SolventVolume
+CatalystAmount
+CoCatalystAmount
+SolventMolarMass
+SolventDensity
+Metal_Z
+Cocat_MAO
+Cocat_PMAO
+Cocat_dMAO
+Cocat_MMAO
+Cocat_sMAO
+Cocat_SSMAO
+Cocat_LDHMAO
+Cocat_PHT
+Bis-Ligand Steric Width
+Normalized Accessible Volume

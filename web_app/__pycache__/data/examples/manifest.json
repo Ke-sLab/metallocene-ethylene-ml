@@ -1,0 +1,556 @@
+{
+  "mode": "public_examples",
+  "sample_count": 68,
+  "paper_library_count": 111118,
+  "paper_enumerated_count": 111188,
+  "paper_overlap_count": 70,
+  "descriptor_source_sha256": "51353268a070caea2c31ce6c1fc13e8e8efaf370b02c6d4dfc75f62ce5a6e571",
+  "selection": "One available identity per scaffold and metal plus the supplied S01 example; exact source descriptor rows retained",
+  "examples": [
+    {
+      "Structure": "S01-Hf-H-H-H-H-Me",
+      "filename": "S01-Hf-H-H-H-H-Me.xyz",
+      "sha256": "90bfa04325b515ada53ed7ebea062556f98e166a7a0fd37d1e6032ab97fea2ef",
+      "atoms": 17,
+      "scaffold": "S01",
+      "metal": "Hf"
+    },
+    {
+      "Structure": "S01-Hf-H-H-H-H-H",
+      "filename": "S01-Hf-H-H-H-H-H.xyz",
+      "sha256": "72dd7a0f3bbb9b3ef114ec3dec8c261836bfc6c62b234af9214f14841c450904",
+      "atoms": 14,
+      "scaffold": "S01",
+      "metal": "Hf"
+    },
+    {
+      "Structure": "S01-Ti-H-H-H-H-H",
+      "filename": "S01-Ti-H-H-H-H-H.xyz",
+      "sha256": "5aa2face022a7ce9b4a6b646222f2ddcd7b697dfbedbd90aad278f3adc1ebb9d",
+      "atoms": 14,
+      "scaffold": "S01",
+      "metal": "Ti"
+    },
+    {
+      "Structure": "S01-Zr-H-H-H-H-H",
+      "filename": "S01-Zr-H-H-H-H-H.xyz",
+      "sha256": "ca38dffd28c510d9a6f3e60b5d70731c00584ea3897a503860f99e192672b1de",
+      "atoms": 14,
+      "scaffold": "S01",
+      "metal": "Zr"
+    },
+    {
+      "Structure": "S02-Hf-H-H-H-H-H",
+      "filename": "S02-Hf-H-H-H-H-H.xyz",
+      "sha256": "77f441f8e0781a59f0c4f52abf690d4eb8fa63c92ad39c0094d5482f76dfb230",
+      "atoms": 41,
+      "scaffold": "S02",
+      "metal": "Hf"
+    },
+    {
+      "Structure": "S02-Ti-H-H-H-H-Me",
+      "filename": "S02-Ti-H-H-H-H-Me.xyz",
+      "sha256": "039b3fbdd587ca342767ec4625ed33b809df6e60d7542820548b440b5cddfa7c",
+      "atoms": 44,
+      "scaffold": "S02",
+      "metal": "Ti"
+    },
+    {
+      "Structure": "S02-Zr-H-H-H-H-H",
+      "filename": "S02-Zr-H-H-H-H-H.xyz",
+      "sha256": "80df77e0234e9b58b2420619ca353993c045f38af7f510f3eb6192e05272d387",
+      "atoms": 41,
+      "scaffold": "S02",
+      "metal": "Zr"
+    },
+    {
+      "Structure": "S03-Hf-Me-H-H-H-H-H",
+      "filename": "S03-Hf-Me-H-H-H-H-H.xyz",
+      "sha256": "ae3290ccf9feb8c566b74ac38a5f923aaf67c6767c7bceaf50a9db71c96c7a3f",
+      "atoms": 31,
+      "scaffold": "S03",
+      "metal": "Hf"
+    },
+    {
+      "Structure": "S03-Ti-Me-H-H-H-H-H",
+      "filename": "S03-Ti-Me-H-H-H-H-H.xyz",
+      "sha256": "b44c151f3f6f1989fbc32aa4c82552dbdf0befd3bc72eeccaf0ddf6b231d79e3",
+      "atoms": 31,
+      "scaffold": "S03",
+      "metal": "Ti"
+    },
+    {
+      "Structure": "S03-Zr-Me-H-H-H-H-H",
+      "filename": "S03-Zr-Me-H-H-H-H-H.xyz",
+      "sha256": "b047d4fb0fc79188123c0b9be1c884a81deea1408b9e8987220f7f19063b66b3",
+      "atoms": 31,
+      "scaffold": "S03",
+      "metal": "Zr"
+    },
+    {
+      "Structure": "S04-Hf-H-H-H-H",
+      "filename": "S04-Hf-H-H-H-H.xyz",
+      "sha256": "a910f072d6d8014fb482203fb205a18e06d0deece828625c1378119cf3fef924",
+      "atoms": 35,
+      "scaffold": "S04",
+      "metal": "Hf"
+    },
+    {
+      "Structure": "S04-Ti-H-H-H-H",
+      "filename": "S04-Ti-H-H-H-H.xyz",
+      "sha256": "b6e5080ade928e19c5dd62db6b6f90b220e3c5d20d69a6f444d671980d5cead8",
+      "atoms": 35,
+      "scaffold": "S04",
+      "metal": "Ti"
+    },
+    {
+      "Structure": "S04-Zr-H-H-H-H",
+      "filename": "S04-Zr-H-H-H-H.xyz",
+      "sha256": "3c6741463e03f9ffa181a94119ffdcdcf674f78dd5a3053f4b3815ce9754fd16",
+      "atoms": 35,
+      "scaffold": "S04",
+      "metal": "Zr"
+    },
+    {
+      "Structure": "S05-Hf-H-H-H-H",
+      "filename": "S05-Hf-H-H-H-H.xyz",
+      "sha256": "dc09a82757f51282c39996924c874722aa59945dfc48dd8f440002a15ec27cab",
+      "atoms": 41,
+      "scaffold": "S05",
+      "metal": "Hf"
+    },
+    {
+      "Structure": "S05-Ti-H-H-H-H",
+      "filename": "S05-Ti-H-H-H-H.xyz",
+      "sha256": "a9666537ff4e8ace9c24b6c62ac1754c8def329c8b04143075289a0c86e2203f",
+      "atoms": 41,
+      "scaffold": "S05",
+      "metal": "Ti"
+    },
+    {
+      "Structure": "S05-Zr-H-H-H-H",
+      "filename": "S05-Zr-H-H-H-H.xyz",
+      "sha256": "48e725ff14cdb845d89b93d809c52e9f16667769336ad1c3f5602ef4df4257ee",
+      "atoms": 41,
+      "scaffold": "S05",
+      "metal": "Zr"
+    },
+    {
+      "Structure": "S06-Hf-Me-tBu-H-H-H-H",
+      "filename": "S06-Hf-Me-tBu-H-H-H-H.xyz",
+      "sha256": "57d22e0e787ca710c773cf48921ef43297942db7777b2f0380cf628a983342e1",
+      "atoms": 53,
+      "scaffold": "S06",
+      "metal": "Hf"
+    },
+    {
+      "Structure": "S06-Ti-Me-tBu-H-H-H-Me",
+      "filename": "S06-Ti-Me-tBu-H-H-H-Me.xyz",
+      "sha256": "6e6086233961c80827a7f6a64eb3c1d95674e31af7c58ddcaef388fd49555356",
+      "atoms": 62,
+      "scaffold": "S06",
+      "metal": "Ti"
+    },
+    {
+      "Structure": "S06-Zr-Me-tBu-H-H-H-H",
+      "filename": "S06-Zr-Me-tBu-H-H-H-H.xyz",
+      "sha256": "f2e41d524c4f60e2702db26f2ddd2bbe48b4e8ae5a77713fdc4ca41803fb4f54",
+      "atoms": 53,
+      "scaffold": "S06",
+      "metal": "Zr"
+    },
+    {
+      "Structure": "S07-Hf-H-H-H-H-H-H-H-H-H-H",
+      "filename": "S07-Hf-H-H-H-H-H-H-H-H-H-H.xyz",
+      "sha256": "a6ab039e0435c54baf30dd450b1aa004ef6a72e094fca0e7dd9b3cb99cfe8b1d",
+      "atoms": 23,
+      "scaffold": "S07",
+      "metal": "Hf"
+    },
+    {
+      "Structure": "S07-Ti-H-H-H-H-H-H-H-H-H-Me",
+      "filename": "S07-Ti-H-H-H-H-H-H-H-H-H-Me.xyz",
+      "sha256": "8a521e37ead5a08f51f4ff70ae8db07fb7c9ef34d022afa57ca0fd85cb64beaf",
+      "atoms": 26,
+      "scaffold": "S07",
+      "metal": "Ti"
+    },
+    {
+      "Structure": "S07-Zr-H-H-H-H-H-H-H-H-H-Me",
+      "filename": "S07-Zr-H-H-H-H-H-H-H-H-H-Me.xyz",
+      "sha256": "6199c49e1583c967214644d26dcc1a0ad3f339b50f9bca1d5a4dc651fd17bd84",
+      "atoms": 26,
+      "scaffold": "S07",
+      "metal": "Zr"
+    },
+    {
+      "Structure": "S08-Hf-H-H-H-H-H-H-H-H-H-H",
+      "filename": "S08-Hf-H-H-H-H-H-H-H-H-H-H.xyz",
+      "sha256": "0aa01e2ac6b7931af2e6e82003ea90f55a2b1c1943ba1fb3048c2cff50c83320",
+      "atoms": 35,
+      "scaffold": "S08",
+      "metal": "Hf"
+    },
+    {
+      "Structure": "S08-Ti-H-H-H-H-H-H-H-H-H-H",
+      "filename": "S08-Ti-H-H-H-H-H-H-H-H-H-H.xyz",
+      "sha256": "446be20299d924587aaf3b68d46787cd5f3f470c35051b3b056aa72a96d96103",
+      "atoms": 35,
+      "scaffold": "S08",
+      "metal": "Ti"
+    },
+    {
+      "Structure": "S08-Zr-H-H-H-H-H-H-Et-H-H-H",
+      "filename": "S08-Zr-H-H-H-H-H-H-Et-H-H-H.xyz",
+      "sha256": "6990eddc9dfe3c891c3d655913fedb1e526b19e58b17ddb3258e7427339aa812",
+      "atoms": 41,
+      "scaffold": "S08",
+      "metal": "Zr"
+    },
+    {
+      "Structure": "S09-Hf-H-H-H-H-H-H-H-H-H-H",
+      "filename": "S09-Hf-H-H-H-H-H-H-H-H-H-H.xyz",
+      "sha256": "f4bd67ebcd194623531c9a6dd98d23d1c96788e85e3636a2730084dabebff568",
+      "atoms": 35,
+      "scaffold": "S09",
+      "metal": "Hf"
+    },
+    {
+      "Structure": "S09-Ti-H-H-H-H-H-H-H-H-H-H",
+      "filename": "S09-Ti-H-H-H-H-H-H-H-H-H-H.xyz",
+      "sha256": "9d062243d341b9e37eebc3843101f04579289a225bb6ae51060d3a50d7406940",
+      "atoms": 35,
+      "scaffold": "S09",
+      "metal": "Ti"
+    },
+    {
+      "Structure": "S09-Zr-H-H-H-H-H-H-H-H-H-H",
+      "filename": "S09-Zr-H-H-H-H-H-H-H-H-H-H.xyz",
+      "sha256": "751498586f6f49f5295b238b1a4010f73a1fd7a6827658ea6abeb9e681713071",
+      "atoms": 35,
+      "scaffold": "S09",
+      "metal": "Zr"
+    },
+    {
+      "Structure": "S10-Hf-H-H-H-H-H-H-H-H",
+      "filename": "S10-Hf-H-H-H-H-H-H-H-H.xyz",
+      "sha256": "c69f53cc29e0f530b7a6321d167a2d7cde763400cc0a152f4e91a60a36e6c22a",
+      "atoms": 30,
+      "scaffold": "S10",
+      "metal": "Hf"
+    },
+    {
+      "Structure": "S10-Ti-H-H-H-H-H-H-H-H",
+      "filename": "S10-Ti-H-H-H-H-H-H-H-H.xyz",
+      "sha256": "2eed293779482ed7f7297dd60d79179b28186c6e964e7c2971e738ee198e346f",
+      "atoms": 30,
+      "scaffold": "S10",
+      "metal": "Ti"
+    },
+    {
+      "Structure": "S10-Zr-H-H-H-H-H-H-H-Me",
+      "filename": "S10-Zr-H-H-H-H-H-H-H-Me.xyz",
+      "sha256": "2f9c68d1e8b5fc84efe244f7b279567d6a35023b09fb619e4b2d29dd497ce122",
+      "atoms": 33,
+      "scaffold": "S10",
+      "metal": "Zr"
+    },
+    {
+      "Structure": "S11-Hf-Et-H-H-H-H-H-H-H-H",
+      "filename": "S11-Hf-Et-H-H-H-H-H-H-H-H.xyz",
+      "sha256": "5232c481c7e45bcb1d5c5e14e3ababa9049f67f38e5271e16d1df73506036f89",
+      "atoms": 41,
+      "scaffold": "S11",
+      "metal": "Hf"
+    },
+    {
+      "Structure": "S11-Ti-Et-H-H-H-H-H-H-H-H",
+      "filename": "S11-Ti-Et-H-H-H-H-H-H-H-H.xyz",
+      "sha256": "2a36239120760501c16d0f1250a0419e94ba3f9ce1c865a017d137fee41e13bf",
+      "atoms": 41,
+      "scaffold": "S11",
+      "metal": "Ti"
+    },
+    {
+      "Structure": "S11-Zr-Et-H-H-H-H-H-H-H-Me",
+      "filename": "S11-Zr-Et-H-H-H-H-H-H-H-Me.xyz",
+      "sha256": "6207436460ac392a221dbb078da98ff49c6fcf345684332110316bfa79a5ab6e",
+      "atoms": 44,
+      "scaffold": "S11",
+      "metal": "Zr"
+    },
+    {
+      "Structure": "S12-Hf-H-H-H-H-H-H-H-H",
+      "filename": "S12-Hf-H-H-H-H-H-H-H-H.xyz",
+      "sha256": "c55f6fef590ebb38a683a094d60cbadb86ec04dc8a0f50bb9165fba10e235b17",
+      "atoms": 36,
+      "scaffold": "S12",
+      "metal": "Hf"
+    },
+    {
+      "Structure": "S12-Ti-H-H-H-H-H-H-H-H",
+      "filename": "S12-Ti-H-H-H-H-H-H-H-H.xyz",
+      "sha256": "7954530aca260b28178cc17476ada65e3f827a96f6c6005bf9733d400534e7e2",
+      "atoms": 36,
+      "scaffold": "S12",
+      "metal": "Ti"
+    },
+    {
+      "Structure": "S12-Zr-H-H-H-H-H-H-H-H",
+      "filename": "S12-Zr-H-H-H-H-H-H-H-H.xyz",
+      "sha256": "8fd2824a127155c6689d5faab6928cd50a86f40e750d81b9d0c8723071eeb9db",
+      "atoms": 36,
+      "scaffold": "S12",
+      "metal": "Zr"
+    },
+    {
+      "Structure": "S13-Hf-H-H-H-H-H-H-H-H",
+      "filename": "S13-Hf-H-H-H-H-H-H-H-H.xyz",
+      "sha256": "f199954a723f965fd21a47af5f811f7325ad68f03e5a6a410978e433eac06977",
+      "atoms": 39,
+      "scaffold": "S13",
+      "metal": "Hf"
+    },
+    {
+      "Structure": "S13-Ti-H-H-H-H-H-H-H-H",
+      "filename": "S13-Ti-H-H-H-H-H-H-H-H.xyz",
+      "sha256": "0ba11c61211bcd139cfad569b91e5adf96ea51d59025a8df60d5e8a8665294f5",
+      "atoms": 39,
+      "scaffold": "S13",
+      "metal": "Ti"
+    },
+    {
+      "Structure": "S13-Zr-H-H-H-H-H-Et-H-H",
+      "filename": "S13-Zr-H-H-H-H-H-Et-H-H.xyz",
+      "sha256": "428305fe1c50681a35f92bf8bcc7a8a2c1fa6f8685bb23f8fa388bbae79dd8e9",
+      "atoms": 45,
+      "scaffold": "S13",
+      "metal": "Zr"
+    },
+    {
+      "Structure": "S14-Hf-Me-H-H-H-H-H-H-H-H",
+      "filename": "S14-Hf-Me-H-H-H-H-H-H-H-H.xyz",
+      "sha256": "309484566eb1c404eadc4e90aec5d0dcafec4c448e1e7f1e5a971b1ccdf4958f",
+      "atoms": 42,
+      "scaffold": "S14",
+      "metal": "Hf"
+    },
+    {
+      "Structure": "S14-Ti-Me-H-H-H-H-H-H-H-H",
+      "filename": "S14-Ti-Me-H-H-H-H-H-H-H-H.xyz",
+      "sha256": "79f690f85d974cafc4ce45a101d8a55233d8c45d9f81767b78c3725023e7f626",
+      "atoms": 42,
+      "scaffold": "S14",
+      "metal": "Ti"
+    },
+    {
+      "Structure": "S14-Zr-Me-H-H-H-H-H-Et-H-H",
+      "filename": "S14-Zr-Me-H-H-H-H-H-Et-H-H.xyz",
+      "sha256": "9604665ab1fd74e18278b7de9ce5a8dea9fbb9958f2c6878a5e512daa94589b3",
+      "atoms": 48,
+      "scaffold": "S14",
+      "metal": "Zr"
+    },
+    {
+      "Structure": "S15-Hf-H-H-H-H",
+      "filename": "S15-Hf-H-H-H-H.xyz",
+      "sha256": "70f2d16c41f7df61bd8276be52ce8f0f1707c89f522330bbaf85ff3d9a942793",
+      "atoms": 47,
+      "scaffold": "S15",
+      "metal": "Hf"
+    },
+    {
+      "Structure": "S15-Ti-H-H-H-H",
+      "filename": "S15-Ti-H-H-H-H.xyz",
+      "sha256": "d60313f0c35775f0960269c87d5a9bb3b4d46960b2e5b1d2fe61d405b96db1f4",
+      "atoms": 47,
+      "scaffold": "S15",
+      "metal": "Ti"
+    },
+    {
+      "Structure": "S15-Zr-H-H-H-Me",
+      "filename": "S15-Zr-H-H-H-Me.xyz",
+      "sha256": "b6b437e5ca92377fc31a64599811afb0c0a95d61d151ef14843239826d1f92c8",
+      "atoms": 50,
+      "scaffold": "S15",
+      "metal": "Zr"
+    },
+    {
+      "Structure": "S16-Hf-H-H-H-H-H-H-H-H",
+      "filename": "S16-Hf-H-H-H-H-H-H-H-H.xyz",
+      "sha256": "0a845f34f1dcdb1892491c6efc9087097753f1dd9c59ca4d1bcc44783a13bf07",
+      "atoms": 39,
+      "scaffold": "S16",
+      "metal": "Hf"
+    },
+    {
+      "Structure": "S16-Ti-H-H-H-H-H-H-H-H",
+      "filename": "S16-Ti-H-H-H-H-H-H-H-H.xyz",
+      "sha256": "76d950c6c2acae698e4e6b5ef9297d267520e5cd8074ad74ef10c5fa1bca519c",
+      "atoms": 39,
+      "scaffold": "S16",
+      "metal": "Ti"
+    },
+    {
+      "Structure": "S16-Zr-H-H-H-H-H-H-H-H",
+      "filename": "S16-Zr-H-H-H-H-H-H-H-H.xyz",
+      "sha256": "b7191ef77e7e6fb3ce6d00fd47d340f6f22544f5077919dd7300790564748bd5",
+      "atoms": 39,
+      "scaffold": "S16",
+      "metal": "Zr"
+    },
+    {
+      "Structure": "S17-Hf-Me-H-H-H-H-H-H",
+      "filename": "S17-Hf-Me-H-H-H-H-H-H.xyz",
+      "sha256": "46df660c36c0fbca9cd0ba8c582eb03990e4b0de9ffa57104253e4eaaf55fe42",
+      "atoms": 42,
+      "scaffold": "S17",
+      "metal": "Hf"
+    },
+    {
+      "Structure": "S17-Ti-Me-H-H-H-H-H-H",
+      "filename": "S17-Ti-Me-H-H-H-H-H-H.xyz",
+      "sha256": "cffa2b5c4fd9b17d4f1cbe5f52109c03fcd74a70d7dd14df9fe8879e83ed3e6c",
+      "atoms": 42,
+      "scaffold": "S17",
+      "metal": "Ti"
+    },
+    {
+      "Structure": "S17-Zr-Ph-H-H-H-H-H-H",
+      "filename": "S17-Zr-Ph-H-H-H-H-H-H.xyz",
+      "sha256": "fa29ae5981226bee5d5bd21b8f09ab7e6bc7f2fcf61d82aae65e8e7c85ca3a13",
+      "atoms": 56,
+      "scaffold": "S17",
+      "metal": "Zr"
+    },
+    {
+      "Structure": "S18-Hf-Et-Et-H-H-H-H-H-H",
+      "filename": "S18-Hf-Et-Et-H-H-H-H-H-H.xyz",
+      "sha256": "d72876a72d3b3a324aed3e7d08306f12a717f16dff4f7b9fa4931d44f0df6bad",
+      "atoms": 54,
+      "scaffold": "S18",
+      "metal": "Hf"
+    },
+    {
+      "Structure": "S18-Ti-Et-Et-H-H-H-H-H-H",
+      "filename": "S18-Ti-Et-Et-H-H-H-H-H-H.xyz",
+      "sha256": "3c6651baf58db5e339d986590fb4f11e408bd49cc34caa11af0cab0baa9820dd",
+      "atoms": 54,
+      "scaffold": "S18",
+      "metal": "Ti"
+    },
+    {
+      "Structure": "S18-Zr-Et-Et-H-H-H-H-H-H",
+      "filename": "S18-Zr-Et-Et-H-H-H-H-H-H.xyz",
+      "sha256": "38705ce01d361b933cade1f000a78f8a3c09a65b5739975b4fe3e9f45bc2646e",
+      "atoms": 54,
+      "scaffold": "S18",
+      "metal": "Zr"
+    },
+    {
+      "Structure": "S19-Hf-H-H-H-H",
+      "filename": "S19-Hf-H-H-H-H.xyz",
+      "sha256": "218d45d1870f00235427f62534f9c819b3fb616e3cc8e6af98c6b960ac7d0199",
+      "atoms": 54,
+      "scaffold": "S19",
+      "metal": "Hf"
+    },
+    {
+      "Structure": "S19-Ti-H-H-H-H",
+      "filename": "S19-Ti-H-H-H-H.xyz",
+      "sha256": "17fdc2ee7854af8ab6cc52f40a66bb8b5d5dc4430aad3dd2ac3e078e1c4aeee4",
+      "atoms": 54,
+      "scaffold": "S19",
+      "metal": "Ti"
+    },
+    {
+      "Structure": "S19-Zr-H-H-H-H",
+      "filename": "S19-Zr-H-H-H-H.xyz",
+      "sha256": "bfa8555ec6e49a5d95a7a11add0910013db88c0ea5e513696abc85616fecd2a2",
+      "atoms": 54,
+      "scaffold": "S19",
+      "metal": "Zr"
+    },
+    {
+      "Structure": "S20-Hf-H-H-H-H",
+      "filename": "S20-Hf-H-H-H-H.xyz",
+      "sha256": "5b0a65a6ab90c223684065b0f751d0b6bf527d88cf232be2e4328ae8fa33d76f",
+      "atoms": 54,
+      "scaffold": "S20",
+      "metal": "Hf"
+    },
+    {
+      "Structure": "S20-Ti-H-H-H-H",
+      "filename": "S20-Ti-H-H-H-H.xyz",
+      "sha256": "f10aafac612e22b742e5fba8e9b866e1939ff9c5675897ce92f2d556666c8e29",
+      "atoms": 54,
+      "scaffold": "S20",
+      "metal": "Ti"
+    },
+    {
+      "Structure": "S20-Zr-H-H-H-Me",
+      "filename": "S20-Zr-H-H-H-Me.xyz",
+      "sha256": "d03037fbe1b77672c3af943711ed5518550d1c565c5e46c1313d9dd676e1977f",
+      "atoms": 57,
+      "scaffold": "S20",
+      "metal": "Zr"
+    },
+    {
+      "Structure": "S21-Cr-H-H-H-H",
+      "filename": "S21-Cr-H-H-H-H.xyz",
+      "sha256": "10354377c2b95e4d5ae9abf673f73b0aa11566f3ac8388f7787992fa6359d278",
+      "atoms": 28,
+      "scaffold": "S21",
+      "metal": "Cr"
+    },
+    {
+      "Structure": "S22-Cr-H-H-H-H",
+      "filename": "S22-Cr-H-H-H-H.xyz",
+      "sha256": "4b1df0997ceef328ca8fbe04d780c5ac8f1168fb460dd51cb71321346561b868",
+      "atoms": 34,
+      "scaffold": "S22",
+      "metal": "Cr"
+    },
+    {
+      "Structure": "S23-Cr-H-H",
+      "filename": "S23-Cr-H-H.xyz",
+      "sha256": "b63c4b48daaa54ef404a3b8dcaa0d8ff0b428b8c15e728a2232feea2a85eb7eb",
+      "atoms": 44,
+      "scaffold": "S23",
+      "metal": "Cr"
+    },
+    {
+      "Structure": "S24-Cr-H-Me",
+      "filename": "S24-Cr-H-Me.xyz",
+      "sha256": "1731dad8cd7b194e86913d88233e483dd1d1f556c20a87bc63eacfc0e055e4aa",
+      "atoms": 34,
+      "scaffold": "S24",
+      "metal": "Cr"
+    },
+    {
+      "Structure": "S25-Cr-H-H-H-Me",
+      "filename": "S25-Cr-H-H-H-Me.xyz",
+      "sha256": "dcad20f62943b47997328926dc89376666da1b96a85a122cc54ac28e6ca90b1f",
+      "atoms": 40,
+      "scaffold": "S25",
+      "metal": "Cr"
+    },
+    {
+      "Structure": "S26-Cr-H-H-H-H",
+      "filename": "S26-Cr-H-H-H-H.xyz",
+      "sha256": "2b8ce55f752b42ccaa7183306ac80ef5cd03b0f42baa51f493152aac3c96ad48",
+      "atoms": 27,
+      "scaffold": "S26",
+      "metal": "Cr"
+    },
+    {
+      "Structure": "S27-Cr-H-H",
+      "filename": "S27-Cr-H-H.xyz",
+      "sha256": "f99fbeb6477cbef3bcaf2aa48c3380cd8ddb9b6f30f04a59a3cb956faae9ede6",
+      "atoms": 31,
+      "scaffold": "S27",
+      "metal": "Cr"
+    }
+  ],
+  "descriptor_file_sha256": "2898b2ef15dbccbfb123e60ef44fc61c01daec7d774400109e94a71a797af334"
+}

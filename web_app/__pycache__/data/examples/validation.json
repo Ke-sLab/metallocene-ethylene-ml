@@ -1,0 +1,105 @@
+{
+  "example_count": 68,
+  "morfeus_version": "0.7.2",
+  "descriptor_max_abs_error": 5.3290705182007514e-14,
+  "model_heldout_scores": {
+    "A": {
+      "R2": 0.9502238225134325,
+      "MAE": 0.27937443397298,
+      "RMSE": 0.42966601952340455
+    },
+    "Mw": {
+      "R2": 0.8919034971641119,
+      "MAE": 0.3448240557274912,
+      "RMSE": 0.583365549183557
+    },
+    "PDI": {
+      "R2": 0.8218701121558142,
+      "MAE": 0.11839950575315607,
+      "RMSE": 0.16255093863299716
+    }
+  },
+  "evaluation": "Original 694-record input snapshots, seed 48, original 139 test records. No model refit.",
+  "geometry_note": "Source XYZ files copied byte-for-byte. Six composites recomputed; no geometry optimization performed by the public application.",
+  "api_unit_tests_passed": 31,
+  "browser_checks": {
+    "conditions": {
+      "Temperature": 120.0,
+      "Pressure": 6.44,
+      "SolventVolume": 222.8,
+      "CatalystAmount": 0.00012,
+      "CoCatalystAmount": 3.447,
+      "SolventMolarMass": 92.14,
+      "SolventDensity": 0.77019
+    },
+    "cocatalyst": "MAO",
+    "example": "S01-Hf-H-H-H-H-Me",
+    "single_predictions": {
+      "Activity Prediction": {
+        "composite_display": [
+          {
+            "formal_name": "B5 Steric Load",
+            "formula": "B5_max \u00d7 n_substituents_total"
+          },
+          {
+            "formal_name": "Ligand Length per Atom",
+            "formula": "L_mean / Atom_count"
+          }
+        ],
+        "ln_label": "ln(Activity)",
+        "ln_value": 10.17941115789736,
+        "real_label": "Activity",
+        "real_unit": "kg/mol\u00b7h",
+        "real_value": 26354.94382722507,
+        "screening_direction": "desc"
+      },
+      "Molecular Weight Distribution Prediction": {
+        "composite_display": [
+          {
+            "formal_name": "Substituent Buried Density",
+            "formula": "n_substituents_total / VBur_3.5"
+          },
+          {
+            "formal_name": "Metal-Centered Steric Confinement",
+            "formula": "B5_max / MC_dist_mean"
+          }
+        ],
+        "ln_label": "ln(Molecular Weight Distribution)",
+        "ln_value": 0.9739619379362782,
+        "real_label": "Molecular Weight Distribution",
+        "real_unit": "",
+        "real_value": 2.6484165627950715,
+        "screening_direction": "asc"
+      },
+      "Molecular Weight Prediction": {
+        "composite_display": [
+          {
+            "formal_name": "Bis-Ligand Steric Width",
+            "formula": "is_bis \u00d7 B1_mean"
+          },
+          {
+            "formal_name": "Normalized Accessible Volume",
+            "formula": "SASA_total_volume / Atom_count"
+          }
+        ],
+        "ln_label": "ln(Molecular Weight)",
+        "ln_value": 10.646377789854704,
+        "real_label": "Molecular Weight",
+        "real_unit": "g/mol",
+        "real_value": 42040.0405628944,
+        "screening_direction": "desc"
+      }
+    },
+    "condition_rows": 3,
+    "library_external_predictions_equal": true,
+    "original_card_layout_unchanged": true,
+    "mobile_layout_matches_original": true,
+    "javascript_errors": [],
+    "external_requests": [],
+    "xyz_download_text_matches_source": true,
+    "viewer_rotation": true,
+    "condition_table_scrolls_inside_card": true
+  },
+  "acceptance_date": "2026-11-27",
+  "optional_local_library_index_count_verified": 111118
+}
