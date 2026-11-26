@@ -1,0 +1,16 @@
+2026-11-27 00:20:27 [LAUNCHER] Project: D:\论文\聚乙烯的文献ML\论文撰写\metallocene-ethylene-包含虚拟库平台\web_app
+2026-11-27 00:20:27 [LAUNCHER] Python: D:\anaconda\envs\web_new\python.exe
+2026-11-27 00:20:27 [LAUNCHER] JOB_MODE=async is automatically set for BOTH child processes.
+2026-11-27 00:20:27 [LAUNCHER] Starting one worker ...
+2026-11-27 00:20:30 [WORKER] 2026-11-27 00:20:30,371 INFO Screening worker ready (one heavy screening at a time).
+2026-11-27 00:20:30 [LAUNCHER] Starting Waitress web server ...
+2026-11-27 00:20:34 [LAUNCHER] READY: local address = http://127.0.0.1:5000
+2026-11-27 00:20:34 [LAUNCHER] Bind address: 127.0.0.1; local-only by default.
+2026-11-27 00:20:34 [LAUNCHER] ONE heavy screening job runs at a time; other users can queue tasks.
+2026-11-27 00:20:34 [LAUNCHER] No public internet or user account security is configured: use trusted private LAN only.
+2026-11-27 00:20:34 [LAUNCHER] Logs: D:\论文\聚乙烯的文献ML\论文撰写\metallocene-ethylene-包含虚拟库平台\web_app\runtime\logs
+2026-11-27 00:20:34 [LAUNCHER] Press Ctrl+C here to stop BOTH services; finish active jobs first.
+2026-11-27 00:20:50 [LAUNCHER] Ctrl+C received; stopping both services.
+2026-11-27 00:20:50 [LAUNCHER] Stopping WEB (PID 7080) ...
+2026-11-27 00:20:50 [LAUNCHER] Stopping WORKER (PID 58440) ...
+2026-11-27 00:20:50 [LAUNCHER] All launcher-managed services stopped (check warnings if any).

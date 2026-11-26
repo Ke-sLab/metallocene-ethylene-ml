@@ -1,0 +1,9 @@
+# HTTPS certificate auto-issuance requires a real domain pointing to this server
+# and publicly reachable TCP ports 80 and 443.
+{$DOMAIN} {
+    encode gzip zstd
+    basic_auth {
+        {$BASIC_AUTH_USER} {$BASIC_AUTH_HASH}
+    }
+    reverse_proxy web:8000
+}
