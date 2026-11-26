@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Composite Descriptor Prediction Platform</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Vendored renderer: no external network is needed for 3D display. -->
+  <script src="{{ url_for('static', filename='vendor/3Dmol-min.js') }}"></script>
+
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/app.css') }}">
+</head>
+
+<body>
+  <main class="page">
+    <section class="header">
+      <div id="deployment-status" class="deployment-status" role="status">Checking deployment setup...</div>
+      <h1>Composite Descriptor Prediction Platform</h1>
+    </section>
+
+    <nav class="tabs" aria-label="Mode selection">
+      <button class="tab-button active" type="button" data-tab="single">1. Single Catalyst Prediction</button>
+      <button class="tab-button" type="button" data-tab="custom">2. Condition-Space Screening</button>
+      <button class="tab-button" type="button" data-tab="screening">3. External Structure Prediction</button>
+    </nav>
+
+    <section id="single" class="tab-panel active">
+      <div class="layout">
+        <div>
+          <div class="card">
+            <h2>Single Catalyst Prediction</h2>
+            <form id="single-form">
+              <h3>Reaction and chemical inputs</h3>
+              <div id="single-training-ranges" class="training-ranges-container"></div>
+              <div id="single-chemistry-fields" class="chemistry-select-grid"></div>
+              <div class="grid2" id="single-literature-fields"></div>
+
+              <h3>Structure</h3>
+              <div class="field">
+                <label for="single-structure-name">Catalyst File / Structure Name</label>
+                <input id="single-structure-name" type="text" required>
+              </div>
+
+              <div class="button-row">
+                <button id="single-load-structure-btn" class="button secondary" type="button">Load 3D Structure</button>
+                <button id="single-predict-btn" class="button" type="submit">Predict All</button>
+              </div>
+
+            </form>
+          </div>
+
+          <div class="card">
+            <h2>Current Configuration</h2>
+            <div id="config-box" class="config">Loading configuration...</div>
+          </div>
+        </div>
+
+        <div>
+          <div class="card">
+            <h2>Results and Structure</h2>
+            <div id="single-error" class="error"></div>
+            <div id="single-meta" class="meta"></div>
+            <div id="single-domain" class="domain-notice" style="display:none;"></div>
+            <div id="single-result" class="result"></div>
+            <details id="single-structure-details" style="display:none;" open>
+              <summary>View 3D structure</summary>
+              <div id="single-structure-meta" class="hint"></div>
+              <a id="single-download-link" class="button download" href="#" download>Download current XYZ</a>
+              <div class="viewer-wrap"><div id="single-mol-viewer" class="mol-viewer"></div></div>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="custom" class="tab-panel">
+      <div class="condition-page-grid">
+        <form id="custom-form" class="condition-form-contents">
+          <div class="card condition-scope-card">
+            <div class="condition-card-heading">
+              <div>
+                <h2>Condition-Space Screening</h2>
+              </div>
+              <span class="section-pill">Mode 2</span>
+            </div>
+
+            <div id="custom-scope-preview" class="condition-summary-box">
+              Scope preview has not been calculated.
+            </div>
+
+            <h3>1. Single Catalyst Structure</h3>
+            <div class="condition-structure-layout">
+              <div class="condition-structure-controls">
+                <div class="field">
+                  <label for="custom-structure-name">Structure Name</label>
+                  <input id="custom-structure-name" type="text">
+                </div>
+                <button id="custom-load-structure-btn" class="button secondary" type="button">Load 3D Structure</button>
+              </div>
+
+              <div class="condition-top-viewer-card">
+                <h3>3D Structure Viewer</h3>
+                <div id="custom-meta" class="meta"></div>
+                <details id="custom-structure-details" style="display:none;" open>
+                  <summary>View 3D structure</summary>
+                  <div id="custom-structure-meta" class="hint"></div>
+                  <a id="custom-download-link" class="button download" href="#" download>Download current XYZ</a>
+                  <div class="viewer-wrap"><div id="custom-mol-viewer" class="mol-viewer custom-viewer-height"></div></div>
+                    </details>
+              </div>
+            </div>
+          </div>
+
+          <div class="card condition-space-card">
+            <div class="condition-space-header">
+              <h2>2. Reaction Condition Space</h2>
+            </div>
+
+            <div id="custom-training-ranges" class="training-ranges-container"></div>
+
+            <div id="custom-chemistry-fields" class="chemistry-select-grid"></div>
+            <div id="custom-condition-fields" class="condition-grid condition-fields-grid"></div>
+          </div>
+
+          <div class="card condition-objective-card">
+            <h2>3. Objective Preferences</h2>
+            <div id="custom-objective-fields" class="objective-grid condition-objective-grid"></div>
+
+            <div class="condition-run-panel">
+              <div class="field">
+                <label for="custom-top-n">Number of top condition cases to display</label>
+                <input id="custom-top-n" type="number" min="1" max="200" step="1" value="30">
+              </div>
+              <button id="custom-run-btn" class="button" type="submit">Run Condition-Space Screening</button>
+              <div id="custom-job-status" class="hint" role="status" aria-live="polite"></div>
+            </div>
+          </div>
+        </form>
+
+        <div class="card condition-results-card">
+          <h2>Condition-Space Screening Results</h2>
+          <div id="custom-error" class="error"></div>
+          <div id="custom-batch-summary" class="meta"></div>
+          <div id="custom-domain" class="domain-notice" style="display:none;"></div>
+          <a id="custom-download-csv-btn" class="button download" href="#" download>Download Full Condition Results CSV</a>
+          <div id="custom-results-table"></div>
+        </div>
+      </div>
+    </section>
+
+
+<section id="screening" class="tab-panel">
+      <div class="layout">
+        <div>
+          <div class="card">
+            <h2>External Structure Prediction</h2>
+
+            <form id="screening-form">
+              <h3>Upload XYZ file</h3>
+              <div class="upload-box">
+                <label>Upload XYZ file</label>
+                <div class="file-control">
+                  <input id="screening-xyz-file" class="hidden-file-input" type="file" accept=".xyz,.txt">
+                  <button id="screening-choose-file-btn" class="button secondary small" type="button">Choose File</button>
+                  <span id="screening-file-name" class="file-name">No file selected</span>
+                </div>
+              </div>
+
+              <h3>Prediction targets</h3>
+              <div class="target-grid" id="screening-target-fields"></div>
+              <div class="button-row">
+                <button id="screening-select-all-targets" class="button secondary small" type="button">Select All Targets</button>
+                <button id="screening-clear-targets" class="button secondary small" type="button">Clear Targets</button>
+              </div>
+
+              <h3>Reaction and chemical inputs</h3>
+              <div id="screening-training-ranges" class="training-ranges-container"></div>
+              <div id="screening-chemistry-fields" class="chemistry-select-grid"></div>
+              <div class="grid2" id="screening-literature-fields"></div>
+
+              <h3>Composite descriptors required by selected target(s)</h3>
+              <div class="grid2" id="screening-composite-fields"></div>
+
+              <button id="screening-predict-btn" class="button" type="submit">Predict Selected Targets</button>
+            </form>
+          </div>
+        </div>
+
+        <div>
+          <div class="card">
+            <h2>Prediction Result and Structure</h2>
+            <div id="screening-error" class="error"></div>
+            <div id="screening-domain" class="domain-notice" style="display:none;"></div>
+            <div id="screening-result" class="result"></div>
+            <details id="screening-structure-details" style="display:none;" open>
+              <summary>View uploaded 3D structure</summary>
+              <div id="screening-structure-meta" class="hint"></div>
+              <a id="screening-download-link" class="button download" href="#" download>Download current XYZ</a>
+              <div class="viewer-wrap"><div id="screening-mol-viewer" class="mol-viewer"></div></div>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+  
+  </main>
+  <!-- Defer preserves dependency order; each module contains one responsibility. -->
+  <script defer src="{{ url_for('static', filename='js/core.js') }}"></script>
+  <script defer src="{{ url_for('static', filename='js/condition.js') }}"></script>
+  <script defer src="{{ url_for('static', filename='js/viewer.js') }}"></script>
+  <script defer src="{{ url_for('static', filename='js/external.js') }}"></script>
+</body>
+</html>

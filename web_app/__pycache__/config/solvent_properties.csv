@@ -1,0 +1,6 @@
+SolventType,SolventMolarMass,SolventDensity,ReferenceTemperature,ReferenceSource
+Isobutane,58.12,,,User-provided molar mass
+n-heptane,100.2,,,User-provided molar mass
+Toluene,92.14,,,User-provided molar mass
+Hexane,86.18,,,User-provided molar mass
+n-Pentane,72.15,,,User-provided molar mass
