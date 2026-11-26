@@ -1,0 +1,63 @@
+# One web process (8 request threads), one separate bounded heavy screening
+# worker, shared SQLite/job result volumes, TLS and basic access control.
+# Do not run 2 workers: worker.py enforces a single worker lock.
+services:
+  web:
+    build:
+      context: .
+      dockerfile: deployment/Dockerfile
+    image: metallocene-catalyst-web:paper
+    command: ["gunicorn", "--bind", "0.0.0.0:8000", "--workers", "1", "--threads", "8", "--timeout", "60", "--access-logfile", "-", "app:app"]
+    restart: unless-stopped
+    environment:
+      JOB_MODE: async
+      JOB_DB_PATH: /app/runtime/jobs/jobs.sqlite3
+      CONDITION_RESULTS_DIR: /app/runtime/results
+      MAX_PENDING_JOBS: ${MAX_PENDING_JOBS:-30}
+      JOB_RETENTION_HOURS: ${JOB_RETENTION_HOURS:-48}
+      OMP_NUM_THREADS: "1"
+      OPENBLAS_NUM_THREADS: "1"
+      MKL_NUM_THREADS: "1"
+    volumes: &platform_volumes
+      - ./model_files:/app/model_files:ro
+      - ./data:/app/data:ro
+      - ./config/model_manifest.json:/app/config/model_manifest.json:ro
+      - ./runtime:/app/runtime
+    networks: [private]
+  worker:
+    image: metallocene-catalyst-web:paper
+    command: ["python", "-m", "server.worker"]
+    restart: unless-stopped
+    depends_on: [web]
+    environment:
+      JOB_MODE: async
+      JOB_DB_PATH: /app/runtime/jobs/jobs.sqlite3
+      CONDITION_RESULTS_DIR: /app/runtime/results
+      MAX_PENDING_JOBS: ${MAX_PENDING_JOBS:-30}
+      JOB_RETENTION_HOURS: ${JOB_RETENTION_HOURS:-48}
+      OMP_NUM_THREADS: "1"
+      OPENBLAS_NUM_THREADS: "1"
+      MKL_NUM_THREADS: "1"
+    volumes: *platform_volumes
+    networks: [private]
+  caddy:
+    image: caddy:2
+    restart: unless-stopped
+    depends_on: [web]
+    ports:
+      - "80:80"
+      - "443:443"
+    environment:
+      DOMAIN: ${DOMAIN:?Set DOMAIN in .env}
+      BASIC_AUTH_USER: ${BASIC_AUTH_USER:?Set BASIC_AUTH_USER in .env}
+      BASIC_AUTH_HASH: ${BASIC_AUTH_HASH:?Set BASIC_AUTH_HASH in .env}
+    volumes:
+      - ./deployment/Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+    networks: [private]
+volumes:
+  caddy_data:
+  caddy_config:
+networks:
+  private:
